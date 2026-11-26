@@ -3,6 +3,13 @@ All notable changes to this project 1.4.x per each release will be documented in
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
+## [Unreleased]
+
+### Changed
+- Upgrade Ubuntu based profile dockerfiles to use Eclipse Temurin `8u514-b01` (Ubuntu 24.04 `noble`) as the base image, replacing the discontinued AdoptOpenJDK `jdk8u222-b10`
+- Replace the `netcat` package with `netcat-openbsd` in Ubuntu based dockerfiles, since `netcat` is a virtual package in Ubuntu 24.04
+- Alpine based profile dockerfiles are not upgraded yet, pending the release of the Eclipse Temurin `8u514-b01` Alpine image
+
 ## [v1.4.0.7] - 2020-05-25
 
 ### Added
