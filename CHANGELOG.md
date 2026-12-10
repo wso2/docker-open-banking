@@ -4,6 +4,13 @@ All notable changes to Docker and Docker Compose resources for WSO2 Open Banking
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [Unreleased]
+
+### Changed
+
+- Upgrade profile based dockerfiles to use Eclipse Temurin `8u514-b01` as the base image (Ubuntu 24.04 `noble` for Ubuntu, Alpine 3.24 for Alpine), replacing the discontinued AdoptOpenJDK `jdk8u242-b08`
+- Replace the `netcat` package with `netcat-openbsd` in Ubuntu based dockerfiles, since `netcat` is a virtual package in Ubuntu 24.04
+
 ## [v1.5.0.2] - 2020-09-18
 
 ### Environments
